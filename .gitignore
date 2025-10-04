@@ -1,0 +1,17 @@
+# Ignore virtual environments named venv
+venv/
+**/venv/
+
+# Ignore .env directories (common for environment variables)
+.env/
+**/.env/
+
+# Optional: also ignore .env files
+.env
+**/.env
+
+# Optional: ignore Python cache and compiled files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
